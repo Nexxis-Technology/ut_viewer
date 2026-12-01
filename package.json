@@ -1,0 +1,89 @@
+{
+  "name": "ut-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Viewer for UT datasets: opens a dataset file directly, with no ROS and no server",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/start.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\"",
+    "reference": "node scripts/reference.mjs",
+    "check": "node scripts/build.mjs && node scripts/check.mjs",
+    "dist": "node scripts/build.mjs && electron-builder --mac --win",
+    "dist:mac": "node scripts/build.mjs && electron-builder --mac",
+    "dist:win": "node scripts/build.mjs && electron-builder --win",
+    "dist:linux": "node scripts/build.mjs && electron-builder --linux",
+    "dist:win-installer": "node scripts/build.mjs && electron-builder --win nsis"
+  },
+  "dependencies": {
+    "h5wasm": "0.10.3"
+  },
+  "devDependencies": {
+    "@foxglove/rosmsg": "^5.0.5",
+    "@foxglove/rosmsg2-serialization": "^3.1.2",
+    "@types/node": "^26.6.7",
+    "@types/three": "0.187.0",
+    "electron": "~44.10.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.25.0",
+    "three": "0.187.0",
+    "typescript": "^7.0.2"
+  },
+  "author": "Nexxis Technology Pty Ltd",
+  "build": {
+    "appId": "com.nexxis.ut-viewer",
+    "productName": "UT Viewer",
+    "copyright": "Copyright 2026 Nexxis Technology Pty Ltd",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "!dist/**/*.map",
+      "package.json"
+    ],
+    "asar": false,
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "category": "public.app-category.utilities",
+      "identity": "-",
+      "hardenedRuntime": false
+    },
+    "win": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Science"
+    }
+  }
+}

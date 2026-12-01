@@ -1,0 +1,571 @@
+{
+ "maps": {
+  "plate": {
+   "paintings": 1,
+   "painting": 0,
+   "hits": 2002,
+   "x_size": 64,
+   "y_size": 28,
+   "coverage": {
+    "digest": "0aa98e20332d4c3e7f33b41e1f84102b3d4098c74cab9099a1e1b09ab541d9ff",
+    "hit": 1680,
+    "crossed": 98,
+    "missed": 0
+   },
+   "views": {
+    "thickness/minimum": {
+     "cells": "fb0d9dc541f11d3445cc824fe9ac4f2d1377996536260888588c41edae13ae0f",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "f8fcbb930768a1c56ecdfddb588424433efe32e3c7e94f5104abc325639fe648"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "4de83631d97f383db02a4801a76783fa7a1c8195197c2cb0dae401f16e641a20"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "9ef7dac5c428722894f92b72bdaff456bbf2907ed973e8d33efc2d49c00bc72b"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "6ce5957d423e723f429718f5bcb6c9f6ae3c47003ecd87e7313ccee3329fd235"
+     }
+    },
+    "thickness/latest": {
+     "cells": "c1385fd81516a26c1d109178a0f3ad5380dccab725cd6e7a923550ea2aa4eee4",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "bc99865eb79dfba4c5afdd2bff32f3a1432a445933ffaf7ea941f4b20ab148e1"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "68608d39e43b9ab1089698a05faa9ee7085cfd6edf3f655e1649a2e023072756"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "113bd784c169596217792d25fdbaa7c622a3de74f79279cb139e3f4dba2b391c"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "5f3ee3cf786c71fdad228a90436185196c342fba81964dcdb553068da7a5563e"
+     }
+    },
+    "thickness/first": {
+     "cells": "4231da84134d18498a85eccd2d2f212ebc10a933ce77430d32738b8e40fe63a8",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "dc9f377cb1fb442302b599be4209e7010b76f11bb78b37e732887d2437751fc3"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "7a91c94e7bf604a7c0ea4e812d4cc2dd66589aa0d58c1f6358424860b7130918"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "57fef6e544eb62e2a262da423a4d1fff4ee09920998868fb92a81514b4ccede2"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "b106206e42238a0cd6b1541f321d234cd241e4db1685aa3df36a5fef1fa7e0be"
+     }
+    },
+    "thickness/maximum": {
+     "cells": "ab40504bb037744e1c8a0b4f62380ff629575f2ebc16065ae5e5765b142d7b32",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "c5495d1c956ce7c7c181a29678f646f1a46433752aebc9a8cb9f6246ffc01b5c"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "359e9f2699b863b9510025bdf01a40bd6c90d939c4769596aba3d1e8be2d5cbd"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "9f47d0d9a3f2bbe08287e7dcc053f66187a129e1596ac0f486b94a717c07544d"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "58140f6843ff8ca3aefd131e59b26a588e945200133c68f4c8f52d3f81ef0b21"
+     }
+    },
+    "amplitude/minimum": {
+     "cells": "35d71d854a1cadd38784ea51d8901e50254e45e7aa807fefd565b42bef84ce1c",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "4fe2ad6e8f029fe5803140b2ab14f7f851082b981bed5203ae0b0c4b5d50975a"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "99e54a26c34d5146738357b236a3750303c3075f78362732f705d067acb652bb"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "e6322201208864398e43a39d1ad95ece9da4473873d5a810af83153c3adb9401"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "580e7251a630ef9f975281facf4561f98b683c5f191c1934c7a342381266a9f1"
+     }
+    },
+    "amplitude/latest": {
+     "cells": "c1385fd81516a26c1d109178a0f3ad5380dccab725cd6e7a923550ea2aa4eee4",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "bc99865eb79dfba4c5afdd2bff32f3a1432a445933ffaf7ea941f4b20ab148e1"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "68608d39e43b9ab1089698a05faa9ee7085cfd6edf3f655e1649a2e023072756"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "113bd784c169596217792d25fdbaa7c622a3de74f79279cb139e3f4dba2b391c"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "5f3ee3cf786c71fdad228a90436185196c342fba81964dcdb553068da7a5563e"
+     }
+    },
+    "amplitude/first": {
+     "cells": "4231da84134d18498a85eccd2d2f212ebc10a933ce77430d32738b8e40fe63a8",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "dc9f377cb1fb442302b599be4209e7010b76f11bb78b37e732887d2437751fc3"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "7a91c94e7bf604a7c0ea4e812d4cc2dd66589aa0d58c1f6358424860b7130918"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "57fef6e544eb62e2a262da423a4d1fff4ee09920998868fb92a81514b4ccede2"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "b106206e42238a0cd6b1541f321d234cd241e4db1685aa3df36a5fef1fa7e0be"
+     }
+    },
+    "amplitude/maximum": {
+     "cells": "6d1410a17526e0e046b929f62c69748d7de0cac0bc2009fa41598e27d1994375",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "4e34d101987660237cc5fb98ab231cff641860c704e8bb6607527ebf33e141c7"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "1538b1b8aa88b9715aee8cd29a26d99431bed6563f3adf041689905887dbb11d"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "c7c34b02125009e95918c61e21aaf40e8906a8d54e5baad47286033fe9c56117"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "0d6010ec4e3fb176411543356892e0d97723482e2e6d062d0a45b17125c87889"
+     }
+    },
+    "tof/minimum": {
+     "cells": "fb0d9dc541f11d3445cc824fe9ac4f2d1377996536260888588c41edae13ae0f",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "f8fcbb930768a1c56ecdfddb588424433efe32e3c7e94f5104abc325639fe648"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "4de83631d97f383db02a4801a76783fa7a1c8195197c2cb0dae401f16e641a20"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "9ef7dac5c428722894f92b72bdaff456bbf2907ed973e8d33efc2d49c00bc72b"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "6ce5957d423e723f429718f5bcb6c9f6ae3c47003ecd87e7313ccee3329fd235"
+     }
+    },
+    "tof/latest": {
+     "cells": "c1385fd81516a26c1d109178a0f3ad5380dccab725cd6e7a923550ea2aa4eee4",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "bc99865eb79dfba4c5afdd2bff32f3a1432a445933ffaf7ea941f4b20ab148e1"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "68608d39e43b9ab1089698a05faa9ee7085cfd6edf3f655e1649a2e023072756"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "113bd784c169596217792d25fdbaa7c622a3de74f79279cb139e3f4dba2b391c"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "5f3ee3cf786c71fdad228a90436185196c342fba81964dcdb553068da7a5563e"
+     }
+    },
+    "tof/first": {
+     "cells": "4231da84134d18498a85eccd2d2f212ebc10a933ce77430d32738b8e40fe63a8",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "dc9f377cb1fb442302b599be4209e7010b76f11bb78b37e732887d2437751fc3"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "7a91c94e7bf604a7c0ea4e812d4cc2dd66589aa0d58c1f6358424860b7130918"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "57fef6e544eb62e2a262da423a4d1fff4ee09920998868fb92a81514b4ccede2"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "b106206e42238a0cd6b1541f321d234cd241e4db1685aa3df36a5fef1fa7e0be"
+     }
+    },
+    "tof/maximum": {
+     "cells": "ab40504bb037744e1c8a0b4f62380ff629575f2ebc16065ae5e5765b142d7b32",
+     "owned": 1680,
+     "valid": 1680,
+     "filled": 1680,
+     "samples": 256,
+     "levels": [
+      {
+       "shape": [
+        64,
+        28,
+        256
+       ],
+       "digest": "c5495d1c956ce7c7c181a29678f646f1a46433752aebc9a8cb9f6246ffc01b5c"
+      },
+      {
+       "shape": [
+        32,
+        14,
+        128
+       ],
+       "digest": "359e9f2699b863b9510025bdf01a40bd6c90d939c4769596aba3d1e8be2d5cbd"
+      },
+      {
+       "shape": [
+        16,
+        7,
+        64
+       ],
+       "digest": "9f47d0d9a3f2bbe08287e7dcc053f66187a129e1596ac0f486b94a717c07544d"
+      }
+     ],
+     "block": {
+      "level": 0,
+      "x": [
+       16,
+       32
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "digest": "58140f6843ff8ca3aefd131e59b26a588e945200133c68f4c8f52d3f81ef0b21"
+     }
+    }
+   }
+  }
+ },
+ "format_version": "1.0",
+ "state": "closed",
+ "frames": 143,
+ "streams": 1,
+ "segments": [
+  1
+ ],
+ "labels": {
+  "142": "check"
+ },
+ "dataset": "plate",
+ "notes": []
+}
